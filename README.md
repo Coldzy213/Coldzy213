@@ -1,11 +1,5 @@
 <div align="center">
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1D4ED8,100:38BDF8&text=Raul%20Andrew%20Zamora&fontColor=FFFFFF&fontSize=42&fontAlignY=35&desc=Web%20Developer%20%7C%20Mobile%20Developer%20%7C%20Machine%20Learning%20Enthusiast&descSize=17&descAlignY=56&animation=fadeIn"
-  alt="Raul Andrew Zamora Header"
-/>
-
 # Hi, I'm Raul Andrew Zamora
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&center=true&vCenter=true&width=700&lines=Mobile+Developer;Web+Developer;Machine+Learning+Enthusiast;YOLO+%26+Computer+Vision;Always+Learning+Something+New..." />
@@ -19,32 +13,6 @@ I enjoy developing modern web and mobile applications while exploring **Machine 
 My strongest experience is in **Laravel backend development and REST APIs**, alongside hands-on experience with **Next.js, React.js, Expo React Native, Python, PyTorch, and YOLO**.
 
 </div>
-
----
-
-##  About Me
-
-```javascript
-const drew = {
-    name: "Raul Andrew Zamora",
-    role: "Developer",
-
-    interests: [
-        "Web Development",
-        "Mobile Development",
-        "Machine Learning",
-        "Computer Vision",
-    ],
-
-    currentlyExploring: [
-        "AI Applications",
-        "Computer Vision",
-        "Modern Web Technologies"
-    ],
-
-    motto: "Code is Language."
-};
-```
 
 ---
 
@@ -211,11 +179,5 @@ const drew = {
 <br><br>
 
 ###  Code, Code, Code.
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0F172A,50:1D4ED8,100:38BDF8&text=Thanks%20for%20visiting!&fontColor=FFFFFF&fontSize=22&fontAlignY=72&animation=fadeIn"
-  alt="Profile Footer"
-/>
 
 </div>
