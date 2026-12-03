@@ -3,7 +3,7 @@
 <h1>
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/music-banner.webp" />
-    <img src="./assets/music-banner.jpg" alt="Raul Andrew Zamora. Illustration of a guitarist strumming an acoustic guitar." />
+    <img src="./assets/music-banner.jpg" alt="Raul Andrew Zamora" />
   </picture>
 </h1>
 
