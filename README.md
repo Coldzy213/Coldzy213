@@ -1,11 +1,11 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/music-banner.webp" />
-  <img src="./assets/music-banner.jpg" alt="Illustration of a guitarist playing an acoustic guitar beside a sound wave" />
-</picture>
-
-# Hi, I'm Raul Andrew Zamora
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/music-banner.webp" />
+    <img src="./assets/music-banner.jpg" alt="Raul Andrew Zamora. Illustration of a guitarist strumming an acoustic guitar." />
+  </picture>
+</h1>
 
 **Web & Mobile Developer**
 
