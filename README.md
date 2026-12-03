@@ -1,16 +1,15 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/music-banner.webp" />
+  <img src="./assets/music-banner.jpg" alt="Illustration of a guitarist playing an acoustic guitar beside a sound wave" />
+</picture>
+
 # Hi, I'm Raul Andrew Zamora
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&center=true&vCenter=true&width=700&lines=Mobile+Developer;Web+Developer;Machine+Learning+Enthusiast;YOLO+%26+Computer+Vision;Always+Learning+Something+New..." />
+**Web & Mobile Developer**
 
-<br>
-
-I'm an Software Developer.
-
-I enjoy developing modern web and mobile applications while exploring **Machine Learning, Artificial Intelligence, and Computer Vision**.
-
-My strongest experience is in **Laravel backend development and REST APIs**, alongside hands-on experience with **Next.js, React.js, Expo React Native, Python, PyTorch, and YOLO**.
+I build web and mobile apps and enjoy exploring machine learning, AI, and computer vision.
 
 </div>
 
