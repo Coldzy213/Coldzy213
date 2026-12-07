@@ -59,7 +59,7 @@ I build web and mobile apps and enjoy exploring machine learning, AI, and comput
 
 ### 🛠️ Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,unity,blender&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,postman,docker,npm,vite&theme=dark" />
 
 </div>
 
