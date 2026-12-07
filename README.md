@@ -43,11 +43,11 @@ I build web and mobile apps and enjoy exploring machine learning, AI, and comput
 
 ###  Machine Learning & AI
 
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
 
 <br>
 
-**Ultralytics YOLO • Roboflow • Object Detection • Computer Vision**
+**Ultralytics YOLO • Object Detection • Computer Vision**
 
 <br><br>
 
