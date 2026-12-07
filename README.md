@@ -19,9 +19,9 @@ I build web and mobile apps and enjoy exploring machine learning, AI, and comput
 
 ##  Tech Stack
 
-###  Languages
+### Languages
 
-<img src="https://skillicons.dev/icons?i=js,php,python,cs,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,php,python,cs,java,c,cpp,html,css&theme=dark" />
 
 <br><br>
 
