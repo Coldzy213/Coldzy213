@@ -31,13 +31,17 @@ I build web and mobile apps and enjoy exploring machine learning, AI, and comput
 
 <br>
 
-###  Mobile Development
+### 📱 Mobile Development
 
 <img src="https://skillicons.dev/icons?i=react&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="48" height="48" alt="Expo" />
+
 
 <br>
 
-**React Native • Expo**
+### 🎮 Game Development
+
+<img src="https://skillicons.dev/icons?i=unity,blender&theme=dark" />
 
 <br>
 
