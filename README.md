@@ -23,13 +23,13 @@ I build web and mobile apps and enjoy exploring machine learning, AI, and comput
 
 <img src="https://skillicons.dev/icons?i=js,php,python,cs,java,c,cpp,html,css&theme=dark" />
 
-<br><br>
+<br>
 
 ###  Web Development
 
 <img src="https://skillicons.dev/icons?i=laravel,nextjs,react&theme=dark" />
 
-<br><br>
+<br>
 
 ###  Mobile Development
 
